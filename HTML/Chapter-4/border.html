@@ -1,0 +1,77 @@
+<html lang="en">
+<head>
+    <title>Border</title>
+    <style>
+        
+        p.one,p.two,p.three,p.four,ul{
+            margin:12px auto;
+        }
+        p.one{
+            border-width:2px;
+            border-style: solid;
+            border-color: brown;
+            width: 400px;
+            height: 25px;
+            text-align: center;
+            padding:12px;
+        }
+        p.two{
+            border-width:2px;
+            border-style: dotted;
+            border-color:blue red green violet;
+            width: 400px;
+            text-align: center;
+            padding:12px;
+            height: 25px;
+        }
+        p.three{
+            border-width:2px 2px 2px 2px;
+            border-style: dashed;
+            padding:12px;
+            width: 400px;
+            text-align: center;
+            padding:12px;
+            height: 25px;
+        }
+        p.four{
+            
+            border:3px groove blue;
+            width: 400px;
+            text-align: center;
+            padding:12px;
+            height: 25px;
+        }
+        ul{
+            background-color:aliceblue;
+            width:300px;
+            height:100px;
+
+        }
+        li{
+            display: inline;
+            margin: 4px;
+            text-align: left;
+        }
+        li.coming-soon{
+            /* display:none; */
+            visibility: visible;
+        }
+
+    </style>
+</head>
+<body>
+    <p class="one"> Hohner's "Clavinet" is essentially an electric clavichord.</p>
+    <p class="two"> Hohner's "Clavinet" is essentially an electric clavichord. </p>
+    <p class="three"> Hohner's "Clavinet" is essentially an electric clavichord. </p>
+    <p class="four"> Hohner's "Clavinet" is essentially an electric clavichord. </p>
+    <ul>
+        <li>Home</li>
+        <li>Products</li>
+        <li class="coming-soon">Services</li>
+        <li>about</li>
+        <li>contact </li>
+    </ul>
+
+    
+</body>
+</html>
