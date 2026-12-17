@@ -1,0 +1,46 @@
+ <!-- border on empty cells -->
+<html>
+<head>
+    <title>Tbale-1</title>
+    <style>
+        td{
+            border:1px solid #0088dd;
+            padding:15px;
+        }
+        table.one{
+            empty-cells: hide;
+            border-spacing: 5px 15px;
+
+        }
+        table.two{
+            empty-cells: show;
+            border-collapse:collapse;
+        }
+        
+
+    </style>
+</head>
+<body>
+    <table class="one"> 
+        <tr>
+            <td> 1</td>
+            <td> 2</td>
+        </tr>
+        <tr>
+            <td> 3</td>
+            <td></td>
+        </tr>
+    </table>
+     <table class="two"> 
+        <tr>
+            <td> 1</td>
+            <td> 2</td>
+        </tr>
+        <tr>
+            <td> 3</td>
+            <td></td>
+        </tr>
+    </table>
+    
+</body>
+</html>
